@@ -1,0 +1,28 @@
+{
+  "name": "cacheroute",
+  "version": "1.0.0",
+  "description": "Problem: 3 llama.cpp servers mein har server ki KV cache alag hoti hai. Request galat server par gayi to poora prompt dobara padhna padta hai (slow).",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rahulagnihotri51/cacheroute.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/rahulagnihotri51/cacheroute/issues"
+  },
+  "homepage": "https://github.com/rahulagnihotri51/cacheroute#readme",
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "typescript": "^7.1.2"
+  },
+  "type": "module"
+}
